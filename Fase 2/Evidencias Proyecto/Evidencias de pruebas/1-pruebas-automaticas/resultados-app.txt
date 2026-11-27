@@ -1,0 +1,61 @@
+
+ RUN  v5.0.3 moovex-app
+
+ ok src/lib/pwa.test.ts > PWA > arma las rutas con o sin carpeta base 3ms
+ ok src/lib/pwa.test.ts > PWA > el manifiesto es instalable y sus iconos existen 2ms
+ ok src/lib/pwa.test.ts > PWA > hay un service worker que atiende las peticiones 1ms
+ ok src/lib/route.test.ts > orderStops > parte por la parada más cercana a la bodega y sigue por la más cercana 3ms
+ ok src/lib/route.test.ts > orderStops > no pierde ni duplica paradas 0ms
+ ok src/lib/route.test.ts > haversineKm > Santiago centro → Puente Alto ronda los 18 km en línea recta 0ms
+ ok src/lib/route.test.ts > haversineKm > misma posición = 0 km 0ms
+ ok src/lib/route.test.ts > optimizeRoute > no pierde ni duplica paradas 3ms
+ ok src/lib/route.test.ts > optimizeRoute > nunca es peor que el vecino más cercano 2ms
+ ok src/lib/route.test.ts > optimizeRoute > es igual de bueno que probar todos los órdenes (óptimo) con pocas paradas 5ms
+ ok src/lib/route.test.ts > optimizeRoute > con menos de 3 paradas devuelve lo mismo 0ms
+ ok src/lib/route.test.ts > optimizeOrder (con cualquier distancia) > encuentra el óptimo en una línea: ida y vuelta por el orden natural 0ms
+ ok src/lib/route.test.ts > optimizeOrder (con cualquier distancia) > respeta una matriz asimétrica (tiempos reales no son simétricos) 0ms
+ ok src/lib/scan.test.ts > parseCode > separa el sufijo de bulto 3ms
+ ok src/lib/scan.test.ts > parseCode > acepta número de pedido con o sin #, y espacios 1ms
+ ok src/lib/scan.test.ts > processScan > pedido de un bulto queda ok 1ms
+ ok src/lib/scan.test.ts > processScan > encuentra por número de pedido 0ms
+ ok src/lib/scan.test.ts > processScan > pack incompleto informa cuántos faltan 1ms
+ ok src/lib/scan.test.ts > processScan > el último bulto del pack lo completa 1ms
+ ok src/lib/scan.test.ts > processScan > sin sufijo en un pack toma el siguiente bulto que falta 0ms
+ ok src/lib/scan.test.ts > processScan > mismo bulto dos veces es duplicado y no cuenta 0ms
+ ok src/lib/scan.test.ts > processScan > bulto fuera de rango es no encontrado 0ms
+ ok src/lib/scan.test.ts > processScan > código desconocido es no encontrado 0ms
+ ok src/lib/scan.test.ts > processScan > pedido que no está por recibir es wrong_status 0ms
+ ok src/lib/scan.test.ts > summarizeLot > agrupa por tienda y marca packs incompletos 10ms
+ ok src/lib/rut.test.ts > rut > valida el dígito verificador 3ms
+ ok src/lib/rut.test.ts > rut > acepta K mayúscula o minúscula 0ms
+ ok src/lib/rut.test.ts > rut > formatea con puntos y guion 0ms
+ ok src/lib/mapa.test.ts > ajustarVista > deja todos los puntos dentro del área visible 3ms
+ ok src/lib/mapa.test.ts > ajustarVista > el norte queda arriba y el este a la derecha 0ms
+ ok src/lib/mapa.test.ts > ajustarVista > con un solo punto no revienta y lo deja centrado 0ms
+ ok src/lib/mapa.test.ts > ajustarVista > mundoPx crece hacia el este y hacia el sur 0ms
+ ok src/lib/firma.test.ts > alLienzo > escala del recuadro en pantalla al lienzo fijo 3ms
+ ok src/lib/firma.test.ts > alLienzo > no deja puntos fuera del lienzo 0ms
+ ok src/lib/firma.test.ts > trazosAPath > cada trazo empieza con M y sigue con L 0ms
+ ok src/lib/firma.test.ts > trazosAPath > descarta los toques de un solo punto 0ms
+ ok src/lib/firma.test.ts > firmaValida > exige un mínimo de puntos dibujados 0ms
+ ok src/lib/firma.test.ts > firmaValida > muchos toques sueltos no son una firma 0ms
+ ok src/lib/evidencia.test.ts > medidaReducida > reduce el lado mayor y conserva la proporción 2ms
+ ok src/lib/evidencia.test.ts > medidaReducida > no agranda una imagen pequeña 0ms
+ ok src/lib/evidencia.test.ts > evidencia de entrega > la foto y la firma quedan en el pedido entregado 2ms
+ ok src/lib/evidencia.test.ts > evidencia de entrega > viajan por el registro compartido 1ms
+ ok src/lib/evidencia.test.ts > evidencia de entrega > sin espacio, la entrega se registra igual sin foto ni firma 1ms
+ ok src/state/pedidos.test.ts > derivePedidos > sin acciones no hay nada 2ms
+ ok src/state/pedidos.test.ts > derivePedidos > los pedidos creados quedan por recibir en bodega 1ms
+ ok src/state/pedidos.test.ts > derivePedidos > un pedido recepcionado sale de la lista de bodega pero sigue en el panel 0ms
+ ok src/state/pedidos.test.ts > derivePedidos > la ruta del conductor son los pedidos en camino de su zona, numerados desde 1 con coordenadas 1ms
+ ok src/state/pedidos.test.ts > derivePedidos > respeta el orden del último plan de la zona 0ms
+ ok src/state/pedidos.test.ts > derivePedidos > ignora ids desconocidos del plan y agrega al final los en camino que el plan no nombra 0ms
+ ok src/state/pedidos.test.ts > derivePedidos > un pedido entregado sigue en la ruta, en su lugar, marcado como entregado 0ms
+ ok src/state/pedidos.test.ts > derivePedidos > usa el trazado guardado por el panel solo si coincide con las paradas 0ms
+ ok src/state/pedidos.test.ts > derivePedidos > un registro vacío tras un reinicio vuelve a no tener nada 0ms
+
+ Test Files  8 passed (8)
+      Tests  52 passed (52)
+   Start at  13:21:48
+   Duration  377ms (transform 61%, import 23%, tests 9%, worker 7%)
+

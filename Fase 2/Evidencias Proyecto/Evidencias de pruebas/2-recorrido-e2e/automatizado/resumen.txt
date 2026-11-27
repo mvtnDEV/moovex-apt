@@ -1,0 +1,10 @@
+Importación: pedidos-100-demo.csv: 100 aceptadas · 0 rechazadas
+Panel: 100 pedidos recepcionados y puestos en camino
+PWA: service worker activo en /app/ y manifiesto enlazado
+App: sin firma no se puede confirmar la entrega
+App: pedido #450706 entregado con foto (6 KB), firma, nombre y RUT
+Panel: la ficha del pedido muestra la foto, la firma, quién recibió y su RUT
+Facturación: moovex_facturacion_11-2026.xlsx con neto 1800, IVA 342 y total 2142
+Roles: una tienda no ve Facturación y al abrir su dirección vuelve a Recepciones
+PWA: con el servidor apagado, la app abre desde la copia guardada
+Sin errores de página. Resultado: todos los pasos aprobados.

@@ -1,29 +1,30 @@
-# Evidencias de pruebas y calidad: Moovex
+# Evidencias de pruebas y calidad
 
-Respaldo de la diapositiva "Calidad" de la presentación. Todo corresponde al panel de la demo y usa datos de prueba.
+Corresponden al panel (`moovex-demo`) y a la aplicación (`moovex-app`) de la carpeta [Código fuente](../Codigo%20fuente), con datos de prueba.
 
-| Carpeta | Qué contiene | Qué demuestra |
-|---|---|---|
-| `1-pruebas-automaticas/` | `resultados-vitest.txt` (salida completa), `resultados-vitest.json`, `pruebas-por-modulo.md` y `codigo-de-las-pruebas/` (13 archivos) | **104 pruebas automáticas, 104 en verde**, por módulo |
-| `2-recorrido-e2e/` | 9 capturas y `recorrido.md` | Recorrido completo: importar 100 pedidos, recepcionar, despachar, rutas de las 5 zonas con Mapbox, entrega y facturación |
-| `3-seguridad/` | `resumen-auditoria-seguridad.md` | Auditoría: 8 hallazgos críticos, 7 altos y 8 medios; qué ya se corrigió |
-| `4-datos-de-prueba/` | `pedidos-100-demo.csv` | Los 100 pedidos usados en el recorrido (datos inventados) |
+| Carpeta | Qué contiene |
+|---|---|
+| [`1-pruebas-automaticas`](1-pruebas-automaticas) | Salida de Vitest del panel (109 pruebas) y de la aplicación (52 pruebas), con el [detalle por módulo](1-pruebas-automaticas/pruebas-por-modulo.md) |
+| [`2-recorrido-e2e`](2-recorrido-e2e) | [Recorrido de punta a punta](2-recorrido-e2e/recorrido.md): capturas y resultado de la prueba automatizada |
+| [`3-seguridad`](3-seguridad) | Resumen de la auditoría de seguridad de la plataforma |
+| [`4-datos-de-prueba`](4-datos-de-prueba) | Archivo CSV con 100 pedidos inventados |
+| [`5-qa`](5-qa) | [Lista de control de calidad](5-qa/lista-de-control.md) y [entorno de pruebas](5-qa/entorno-de-pruebas.md) |
 
 ## Cómo repetir las pruebas
 
 ```bash
-cd moovex-demo
+cd "../Codigo fuente/moovex-app"
 npm ci
-npm test            # 104 pruebas con Vitest
-npx tsc --noEmit    # verificación de tipos
+npm run typecheck
+npm test
+
+cd ../moovex-demo
+npm ci
 npm run lint
+npx tsc --noEmit
+npm test
+npm run demo:rebuild     # compila y levanta la demo; detener con Ctrl+C
+npm run e2e              # prueba de punta a punta en Chrome
 ```
 
-## Evidencias que ya están en el repositorio
-
-El plan de pruebas de producción (59 pruebas de facturación, pedidos, seguridad y rendimiento) está en
-`Fase 2/Evidencias Proyecto/Evidencias de documentacion/Anexos/Pruebas/` (`resultados.txt` y `resultados.json`).
-
-## Ubicación sugerida en el repositorio
-
-`Fase 2/Evidencias Proyecto/Evidencias de pruebas/`
+El plan de pruebas de la plataforma (59 pruebas de facturación, pedidos, seguridad y rendimiento) está en [Anexos/Pruebas](../Evidencias%20de%20documentacion/Anexos/Pruebas).

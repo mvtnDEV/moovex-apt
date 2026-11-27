@@ -25,7 +25,7 @@ Moovex reúne la operación en un solo panel y sigue cada pedido desde que ingre
 - Acceso por roles, donde cada tienda ve únicamente sus pedidos.
 - Recepción de pedidos desde canales de venta, archivo CSV o formulario.
 - Recepción en bodega con etiquetas y códigos QR.
-- Aplicación móvil para el conductor, con escaneo y evidencia fotográfica.
+- Aplicación móvil de bodega y conductor, con escaneo y evidencia de entrega con foto y firma.
 - Seguimiento público para el cliente final.
 - Facturación por tienda y zona geográfica, con cálculo de IVA y exportación.
 
@@ -38,7 +38,8 @@ Desarrollar una plataforma SaaS de gestión logística de última milla que cent
 | Capa | Tecnología |
 |---|---|
 | Aplicación web y API | Next.js 14, React 18, TypeScript, Tailwind CSS |
-| Aplicación del conductor | Next.js como aplicación web progresiva (PWA), ZXing para la lectura de códigos |
+| Aplicación de bodega y conductor | Expo y React Native, instalable como aplicación web progresiva (PWA) |
+| Mapas y rutas | Mapbox GL y Mapbox Directions |
 | Base de datos | PostgreSQL en Supabase, Prisma ORM |
 | Almacenamiento | Supabase Storage para las fotos de evidencia |
 | Autenticación y seguridad | NextAuth 5, bcrypt, cifrado AES-256, firmas HMAC-SHA256 |

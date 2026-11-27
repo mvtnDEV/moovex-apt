@@ -1,0 +1,37 @@
+{
+  "name": "moovex-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "demo": "node scripts/demo.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "demo:rebuild": "node scripts/demo.mjs --rebuild",
+    "panel": "node scripts/panel.mjs",
+    "panel:rebuild": "node scripts/panel.mjs --rebuild",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "mapbox-gl": "^3.8.0",
+    "next": "14.2.35",
+    "qrcode": "^1.5.4",
+    "react": "^18",
+    "react-dom": "^18",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5",
+    "vitest": "^2.1.9"
+  }
+}
